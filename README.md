@@ -29,6 +29,7 @@ It comes with a window manager as well as basic applications like an
 - **Asterinas**         ([repository](https://github.com/asterinas/asterinas))
 - **Twilight OS**       ([repository](https://github.com/akashKarmakar02/twilight_os))
 - **Proka OS**       ([repository](https://github.com/RainSTR-Studio/proka-kernel))
+- **AID Core**        ([repository](https://github.com/RolleXXX404/aid-core))
 
 | Name            | Architectures     | Pure Rust | Active? | Kernel architecture          | Target              | Userpace? | Optional GUI? | Contributors | Filesystem              | Network stack              | License                    |
 |-----------------|-------------------|-----------|---------|------------------------------|---------------------|-----------|---------------|--------------|-------------------------|----------------------------|----------------------------|
@@ -53,6 +54,7 @@ It comes with a window manager as well as basic applications like an
 | **Asterinas**   | x86_64            |           | yes     | [Framekernel]                | General purpose     | ?         | ?             | 42           | ?                       | smoltcp                    | MPL 2.0                    |
 | **Twilight OS** | x86_64            | yes       | yes     | Monolithic                   | General + Learning  | yes      | limited     | 2            | MinixFS V3              | smoltcp                    | BSD-3 Clause               |
 | **Proka OS** | x86_64            | yes       | yes     | ?                         | General + Learning  | in progress      | yes    | 2            | ?              | ?                    | MIT              |
+| **AID Core**    | AArch64           | yes       | yes     | Microkernel                  | General purpose     | yes       | no            | 1            | RAM FS, FAT32 (R/W), exFAT (R/W) | None (virtio-net driver)   | Apache-2.0                 |
 
 Also worth noting: [Robigalia](https://gitlab.com/robigalia/sel4), a sel4 userspace, written in Rust.
 
